@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 352" width="1200" height="352" role="img" aria-label="Tech stack: Python, SQL, C++, Java; PyTorch, TensorFlow, Keras, scikit-learn; CrewAI, LangGraph, MCP, RAG, ChromaDB, Ollama; NumPy, SciPy, CVXPY; Pandas, Matplotlib, Seaborn, Tableau; MySQL, SQLite, Git, Docker, Flask, OpenCV.">
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0C1B2E"/>
+      <stop offset="1" stop-color="#140C2C"/>
+    </linearGradient>
+    <linearGradient id="srule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5EEAD4"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="352" rx="18" fill="url(#sbg)"/>
+  <text x="56" y="60" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#F8FAFC">Toolbox</text>
+  <rect x="56" y="76" width="92" height="4" rx="2" fill="url(#srule)"/>
+
+  <g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15">
+    <text x="56" y="122" font-size="13" font-weight="700" fill="#7E8CA0" letter-spacing="1.2">LANGUAGES</text>
+    <text x="300" y="122" fill="#DCE6F2">Python &#160;&#183;&#160; SQL &#160;&#183;&#160; C++ &#160;&#183;&#160; Java</text>
+
+    <text x="56" y="162" font-size="13" font-weight="700" fill="#7E8CA0" letter-spacing="1.2">ML &#38; DEEP LEARNING</text>
+    <text x="300" y="162" fill="#DCE6F2">PyTorch &#160;&#183;&#160; TensorFlow &#160;&#183;&#160; Keras &#160;&#183;&#160; scikit-learn &#160;&#183;&#160; CNNs &#160;&#183;&#160; NLP</text>
+
+    <text x="56" y="202" font-size="13" font-weight="700" fill="#7E8CA0" letter-spacing="1.2">GEN AI</text>
+    <text x="300" y="202" fill="#D8BFFF">CrewAI &#160;&#183;&#160; LangGraph &#160;&#183;&#160; MCP &#160;&#183;&#160; RAG &#160;&#183;&#160; ChromaDB &#160;&#183;&#160; Ollama</text>
+
+    <text x="56" y="242" font-size="13" font-weight="700" fill="#7E8CA0" letter-spacing="1.2">MODELLING</text>
+    <text x="300" y="242" fill="#9FEEE0">NumPy &#160;&#183;&#160; SciPy &#160;&#183;&#160; CVXPY &#160;&#183;&#160; convex &#38; combinatorial optimisation</text>
+
+    <text x="56" y="282" font-size="13" font-weight="700" fill="#7E8CA0" letter-spacing="1.2">DATA</text>
+    <text x="300" y="282" fill="#DCE6F2">Pandas &#160;&#183;&#160; Matplotlib &#160;&#183;&#160; Seaborn &#160;&#183;&#160; Tableau &#160;&#183;&#160; EDA &#160;&#183;&#160; hypothesis testing</text>
+
+    <text x="56" y="322" font-size="13" font-weight="700" fill="#7E8CA0" letter-spacing="1.2">TOOLS</text>
+    <text x="300" y="322" fill="#DCE6F2">MySQL &#160;&#183;&#160; SQLite &#160;&#183;&#160; Git &#160;&#183;&#160; Docker &#160;&#183;&#160; Flask &#160;&#183;&#160; OpenCV &#160;&#183;&#160; AWS (basic)</text>
+  </g>
+</svg>
