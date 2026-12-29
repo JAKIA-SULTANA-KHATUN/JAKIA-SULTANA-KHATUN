@@ -1,10 +1,10 @@
-[![Jakia Sultana Khatun — M.Tech IT at IIEST Shibpur. Data science, machine learning and agentic AI.](./assets/hero.svg?v=3)](https://www.linkedin.com/in/jakia-sultana-khatun)
+[![Jakia Sultana Khatun — M.Tech IT at IIEST Shibpur. Data science, machine learning and agentic AI.](./assets/hero.svg?v=4)](https://www.linkedin.com/in/jakia-sultana-khatun)
 
-[![What I work on: optimisation, agentic AI, applied machine learning and reversible circuits; plus thesis, internship and teaching.](./assets/about-life.svg?v=3)](https://github.com/JAKIA-SULTANA-KHATUN?tab=repositories)
+[![What I work on: optimisation, agentic AI, applied machine learning and reversible circuits; plus thesis, internship and teaching.](./assets/about-life.svg?v=4)](https://github.com/JAKIA-SULTANA-KHATUN?tab=repositories)
 
-[![Tech stack: Python, SQL, C++, Java, PyTorch, scikit-learn, CrewAI, LangGraph, MCP, RAG, Pandas, Docker and more.](./assets/stack.svg?v=3)](https://github.com/JAKIA-SULTANA-KHATUN?tab=repositories)
+[![Tech stack: Python, SQL, C++, Java, PyTorch, scikit-learn, CrewAI, LangGraph, MCP, RAG, Pandas, Docker and more.](./assets/stack.svg?v=4)](https://github.com/JAKIA-SULTANA-KHATUN?tab=repositories)
 
-[![ID card and results: 13.5% fewer gates, 0 mismatches on 174,366 vectors, 0.08 s solver, 26.3% gain, 350+ problems solved, 97% accuracy.](./assets/id-dashboard.svg?v=3)](https://www.linkedin.com/in/jakia-sultana-khatun)
+[![ID card and results: 13.5% fewer gates, 0 mismatches on 174,366 vectors, 0.08 s solver, 26.3% gain, 350+ problems solved, 97% accuracy.](./assets/id-dashboard.svg?v=4)](https://www.linkedin.com/in/jakia-sultana-khatun)
 
 ### Projects
 
@@ -45,10 +45,10 @@ Coursework: Digital Logic Design · Signals and Systems · Digital Signal Proces
 
 Certifications: Summer Internship Certificate, IIEST Shibpur (2026) · Python for Data Science (Coding Club India) · Agentic AI & LLM Development (Udemy)
 
-[![Let’s work together — open to data science, ML and AI engineering roles from 2027.](./assets/connect.svg?v=3)](mailto:ece.20202060@gmail.com)
+[![Let’s work together — open to data science, ML and AI engineering roles from 2027.](./assets/connect.svg?v=4)](mailto:ece.20202060@gmail.com)
 
 <p align="center">
-<a href="https://github.com/JAKIA-SULTANA-KHATUN"><img src="./assets/link-github.svg?v=3" width="32%" alt="GitHub: JAKIA-SULTANA-KHATUN"></a>
-<a href="https://www.linkedin.com/in/jakia-sultana-khatun"><img src="./assets/link-linkedin.svg?v=3" width="32%" alt="LinkedIn: in/jakia-sultana-khatun"></a>
-<a href="mailto:ece.20202060@gmail.com"><img src="./assets/link-gmail.svg?v=3" width="32%" alt="Email: ece.20202060@gmail.com"></a>
+<a href="https://github.com/JAKIA-SULTANA-KHATUN"><img src="./assets/link-github.svg?v=4" width="32%" alt="GitHub: JAKIA-SULTANA-KHATUN"></a>
+<a href="https://www.linkedin.com/in/jakia-sultana-khatun"><img src="./assets/link-linkedin.svg?v=4" width="32%" alt="LinkedIn: in/jakia-sultana-khatun"></a>
+<a href="mailto:ece.20202060@gmail.com"><img src="./assets/link-gmail.svg?v=4" width="32%" alt="Email: ece.20202060@gmail.com"></a>
 </p>
