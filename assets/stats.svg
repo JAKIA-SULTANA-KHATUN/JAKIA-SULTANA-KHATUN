@@ -23,27 +23,23 @@
 <text x="346" y="190" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#F6F4FF" letter-spacing="-0.5" text-anchor="start">174,366</text>
 <text x="346" y="214" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6F6991" letter-spacing="0" text-anchor="start">test vectors, 0 mismatches</text>
 <path d="M628 142 H890" stroke="#262138"/>
-<path d="M628 142 H662" stroke="#F472B6" stroke-width="2.5"/>
-<text x="628" y="190" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#F6F4FF" letter-spacing="-0.5" text-anchor="start">0.89</text>
-<text x="628" y="214" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6F6991" letter-spacing="0" text-anchor="start">R&#178;, air quality model</text>
+<path d="M628 142 H662" stroke="#FBBF24" stroke-width="2.5"/>
+<text x="628" y="190" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#F6F4FF" letter-spacing="-0.5" text-anchor="start">97%</text>
+<text x="628" y="214" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6F6991" letter-spacing="0" text-anchor="start">face recognition accuracy</text>
 <path d="M910 142 H1172" stroke="#262138"/>
-<path d="M910 142 H944" stroke="#FBBF24" stroke-width="2.5"/>
-<text x="910" y="190" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#F6F4FF" letter-spacing="-0.5" text-anchor="start">97%</text>
-<text x="910" y="214" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6F6991" letter-spacing="0" text-anchor="start">face recognition accuracy</text>
+<path d="M910 142 H944" stroke="#2DD4BF" stroke-width="2.5"/>
+<text x="910" y="190" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#F6F4FF" letter-spacing="-0.5" text-anchor="start">0.08 s</text>
+<text x="910" y="214" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6F6991" letter-spacing="0" text-anchor="start">per-epoch solver, 2.1% of opt.</text>
 <path d="M64 238 H326" stroke="#262138"/>
-<path d="M64 238 H98" stroke="#2DD4BF" stroke-width="2.5"/>
-<text x="64" y="286" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#F6F4FF" letter-spacing="-0.5" text-anchor="start">0.08 s</text>
-<text x="64" y="310" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6F6991" letter-spacing="0" text-anchor="start">per-epoch solver, 2.1% of opt.</text>
+<path d="M64 238 H98" stroke="#A78BFA" stroke-width="2.5"/>
+<text x="64" y="286" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#F6F4FF" letter-spacing="-0.5" text-anchor="start">8.64/10</text>
+<text x="64" y="310" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6F6991" letter-spacing="0" text-anchor="start">B.E. CGPA, UIT Burdwan</text>
 <path d="M346 238 H608" stroke="#262138"/>
-<path d="M346 238 H380" stroke="#A78BFA" stroke-width="2.5"/>
-<text x="346" y="286" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#F6F4FF" letter-spacing="-0.5" text-anchor="start">8.64/10</text>
-<text x="346" y="310" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6F6991" letter-spacing="0" text-anchor="start">B.E. CGPA, UIT Burdwan</text>
+<path d="M346 238 H380" stroke="#F472B6" stroke-width="2.5"/>
+<text x="346" y="286" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#F6F4FF" letter-spacing="-0.5" text-anchor="start">350+</text>
+<text x="346" y="310" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6F6991" letter-spacing="0" text-anchor="start">problems on LC / CC / HR</text>
 <path d="M628 238 H890" stroke="#262138"/>
-<path d="M628 238 H662" stroke="#F472B6" stroke-width="2.5"/>
-<text x="628" y="286" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#F6F4FF" letter-spacing="-0.5" text-anchor="start">350+</text>
-<text x="628" y="310" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6F6991" letter-spacing="0" text-anchor="start">problems on LC / CC / HR</text>
-<path d="M910 238 H1172" stroke="#262138"/>
-<path d="M910 238 H944" stroke="#FBBF24" stroke-width="2.5"/>
-<text x="910" y="286" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#F6F4FF" letter-spacing="-0.5" text-anchor="start">26.3%</text>
-<text x="910" y="310" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6F6991" letter-spacing="0" text-anchor="start">gain over the no-RIS baseline</text>
+<path d="M628 238 H662" stroke="#FBBF24" stroke-width="2.5"/>
+<text x="628" y="286" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#F6F4FF" letter-spacing="-0.5" text-anchor="start">26.3%</text>
+<text x="628" y="310" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6F6991" letter-spacing="0" text-anchor="start">gain over the no-RIS baseline</text>
 </svg>

@@ -201,7 +201,6 @@ p.append(sans(64, 104, "Every figure below comes from work I ran and verified my
 cells = [
     ("13.5%",   "fewer gates vs. baseline",        VIOLET),
     ("174,366", "test vectors, 0 mismatches",      TEAL),
-    ("0.89",    "R&#178;, air quality model",      PINK),
     ("97%",     "face recognition accuracy",       AMBER),
     ("0.08 s",  "per-epoch solver, 2.1% of opt.",  TEAL),
     ("8.64/10", "B.E. CGPA, UIT Burdwan",          VIOLET),
