@@ -1,6 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 84" width="380" height="84" role="img" aria-label="LinkedIn: in/jakia-sultana-khatun">
-  <rect width="380" height="84" rx="14" fill="#141E33" stroke="#5EEAD4" stroke-opacity="0.45"/>
-  <rect x="0" y="0" width="5" height="84" rx="2.5" fill="#5EEAD4"/>
-  <text x="34" y="37" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#5EEAD4" letter-spacing="1.3">LINKEDIN</text>
-  <text x="34" y="62" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" fill="#E2E8F0">in/jakia-sultana-khatun</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 92" width="380" height="92" role="img" aria-label="Linkedin: in/jakia-sultana-khatun">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#09090F"/><stop offset="1" stop-color="#0E0D18"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#FFFFFF" fill-opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect width="380" height="92" rx="16" fill="url(#g)"/>
+  <rect width="380" height="92" rx="16" fill="url(#dots)"/>
+  <rect x="0.5" y="0.5" width="379" height="91" rx="16" fill="none" stroke="#262138"/>
+<path d="M24 24 H356" stroke="#2DD4BF" stroke-width="2.5"/>
+<text x="24" y="52" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="500" fill="#2DD4BF" letter-spacing="2.4" text-anchor="start">LINKEDIN</text>
+<text x="24" y="76" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#F6F4FF" letter-spacing="0" text-anchor="start">in/jakia-sultana-khatun</text>
 </svg>

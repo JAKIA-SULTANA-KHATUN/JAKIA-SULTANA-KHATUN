@@ -1,35 +1,95 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 352" width="1200" height="352" role="img" aria-label="Tech stack: Python, SQL, C++, Java; PyTorch, TensorFlow, Keras, scikit-learn; CrewAI, LangGraph, MCP, RAG, ChromaDB, Ollama; NumPy, SciPy, CVXPY; Pandas, Matplotlib, Seaborn, Tableau; MySQL, SQLite, Git, Docker, Flask, OpenCV.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-label="Toolbox: Python, SQL, C++, Java, PyTorch, TensorFlow, Keras, scikit-learn, CrewAI, LangGraph, MCP, RAG, ChromaDB, Ollama, NumPy, SciPy, CVXPY, Pandas, Matplotlib, Seaborn, Tableau, MySQL, SQLite, Git, Docker, Flask, OpenCV.">
   <defs>
-    <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0C1B2E"/>
-      <stop offset="1" stop-color="#140C2C"/>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#09090F"/><stop offset="1" stop-color="#0E0D18"/>
     </linearGradient>
-    <linearGradient id="srule" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#5EEAD4"/>
-      <stop offset="1" stop-color="#C084FC"/>
-    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#FFFFFF" fill-opacity="0.05"/>
+    </pattern>
   </defs>
-  <rect width="1200" height="352" rx="18" fill="url(#sbg)"/>
-  <text x="56" y="60" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#F8FAFC">Toolbox</text>
-  <rect x="56" y="76" width="92" height="4" rx="2" fill="url(#srule)"/>
-
-  <g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15">
-    <text x="56" y="122" font-size="13" font-weight="700" fill="#7E8CA0" letter-spacing="1.2">LANGUAGES</text>
-    <text x="300" y="122" fill="#DCE6F2">Python &#160;&#183;&#160; SQL &#160;&#183;&#160; C++ &#160;&#183;&#160; Java</text>
-
-    <text x="56" y="162" font-size="13" font-weight="700" fill="#7E8CA0" letter-spacing="1.2">ML &#38; DEEP LEARNING</text>
-    <text x="300" y="162" fill="#DCE6F2">PyTorch &#160;&#183;&#160; TensorFlow &#160;&#183;&#160; Keras &#160;&#183;&#160; scikit-learn &#160;&#183;&#160; CNNs &#160;&#183;&#160; NLP</text>
-
-    <text x="56" y="202" font-size="13" font-weight="700" fill="#7E8CA0" letter-spacing="1.2">GEN AI</text>
-    <text x="300" y="202" fill="#D8BFFF">CrewAI &#160;&#183;&#160; LangGraph &#160;&#183;&#160; MCP &#160;&#183;&#160; RAG &#160;&#183;&#160; ChromaDB &#160;&#183;&#160; Ollama</text>
-
-    <text x="56" y="242" font-size="13" font-weight="700" fill="#7E8CA0" letter-spacing="1.2">MODELLING</text>
-    <text x="300" y="242" fill="#9FEEE0">NumPy &#160;&#183;&#160; SciPy &#160;&#183;&#160; CVXPY &#160;&#183;&#160; convex &#38; combinatorial optimisation</text>
-
-    <text x="56" y="282" font-size="13" font-weight="700" fill="#7E8CA0" letter-spacing="1.2">DATA</text>
-    <text x="300" y="282" fill="#DCE6F2">Pandas &#160;&#183;&#160; Matplotlib &#160;&#183;&#160; Seaborn &#160;&#183;&#160; Tableau &#160;&#183;&#160; EDA &#160;&#183;&#160; hypothesis testing</text>
-
-    <text x="56" y="322" font-size="13" font-weight="700" fill="#7E8CA0" letter-spacing="1.2">TOOLS</text>
-    <text x="300" y="322" fill="#DCE6F2">MySQL &#160;&#183;&#160; SQLite &#160;&#183;&#160; Git &#160;&#183;&#160; Docker &#160;&#183;&#160; Flask &#160;&#183;&#160; OpenCV &#160;&#183;&#160; AWS (basic)</text>
-  </g>
+  <rect width="1200" height="440" rx="16" fill="url(#g)"/>
+  <rect width="1200" height="440" rx="16" fill="url(#dots)"/>
+  <rect x="0.5" y="0.5" width="1199" height="439" rx="16" fill="none" stroke="#262138"/>
+<g stroke="#262138" stroke-width="1.4" fill="none"><path d="M22 35 L22 22 L35 22"/><path d="M1178 35 L1178 22 L1165 22"/><path d="M22 405 L22 418 L35 418"/><path d="M1178 405 L1178 418 L1165 418"/></g>
+<text x="64" y="62" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="12" font-weight="500" fill="#6F6991" letter-spacing="2.4" text-anchor="start">02 &#8212; TOOLBOX</text>
+<path d="M64 80 H1136" stroke="#262138"/>
+<text x="64" y="129" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="500" fill="#6F6991" letter-spacing="1.8" text-anchor="start">LANGUAGES</text>
+<rect x="268" y="108" width="71" height="30" rx="5" fill="#A78BFA" fill-opacity="0.085" stroke="#A78BFA" stroke-opacity="0.34"/>
+<text x="303.5" y="128" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">Python</text>
+<rect x="348" y="108" width="48" height="30" rx="5" fill="#A78BFA" fill-opacity="0.085" stroke="#A78BFA" stroke-opacity="0.34"/>
+<text x="372.0" y="128" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">SQL</text>
+<rect x="405" y="108" width="48" height="30" rx="5" fill="#A78BFA" fill-opacity="0.085" stroke="#A78BFA" stroke-opacity="0.34"/>
+<text x="429.0" y="128" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">C++</text>
+<rect x="462" y="108" width="56" height="30" rx="5" fill="#A78BFA" fill-opacity="0.085" stroke="#A78BFA" stroke-opacity="0.34"/>
+<text x="490.0" y="128" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">Java</text>
+<path d="M64 150 H1136" stroke="#262138" stroke-opacity="0.55"/>
+<text x="64" y="181" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="500" fill="#6F6991" letter-spacing="1.8" text-anchor="start">ML &amp; DEEP LEARNING</text>
+<rect x="268" y="160" width="78" height="30" rx="5" fill="#2DD4BF" fill-opacity="0.085" stroke="#2DD4BF" stroke-opacity="0.34"/>
+<text x="307.0" y="180" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">PyTorch</text>
+<rect x="355" y="160" width="101" height="30" rx="5" fill="#2DD4BF" fill-opacity="0.085" stroke="#2DD4BF" stroke-opacity="0.34"/>
+<text x="405.5" y="180" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">TensorFlow</text>
+<rect x="465" y="160" width="63" height="30" rx="5" fill="#2DD4BF" fill-opacity="0.085" stroke="#2DD4BF" stroke-opacity="0.34"/>
+<text x="496.5" y="180" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">Keras</text>
+<rect x="537" y="160" width="116" height="30" rx="5" fill="#2DD4BF" fill-opacity="0.085" stroke="#2DD4BF" stroke-opacity="0.34"/>
+<text x="595.0" y="180" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">scikit-learn</text>
+<rect x="662" y="160" width="56" height="30" rx="5" fill="#2DD4BF" fill-opacity="0.085" stroke="#2DD4BF" stroke-opacity="0.34"/>
+<text x="690.0" y="180" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">CNNs</text>
+<rect x="727" y="160" width="48" height="30" rx="5" fill="#2DD4BF" fill-opacity="0.085" stroke="#2DD4BF" stroke-opacity="0.34"/>
+<text x="751.0" y="180" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">NLP</text>
+<path d="M64 202 H1136" stroke="#262138" stroke-opacity="0.55"/>
+<text x="64" y="233" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="500" fill="#6F6991" letter-spacing="1.8" text-anchor="start">GEN AI</text>
+<rect x="268" y="212" width="71" height="30" rx="5" fill="#F472B6" fill-opacity="0.085" stroke="#F472B6" stroke-opacity="0.34"/>
+<text x="303.5" y="232" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">CrewAI</text>
+<rect x="348" y="212" width="93" height="30" rx="5" fill="#F472B6" fill-opacity="0.085" stroke="#F472B6" stroke-opacity="0.34"/>
+<text x="394.5" y="232" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">LangGraph</text>
+<rect x="450" y="212" width="48" height="30" rx="5" fill="#F472B6" fill-opacity="0.085" stroke="#F472B6" stroke-opacity="0.34"/>
+<text x="474.0" y="232" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">MCP</text>
+<rect x="507" y="212" width="48" height="30" rx="5" fill="#F472B6" fill-opacity="0.085" stroke="#F472B6" stroke-opacity="0.34"/>
+<text x="531.0" y="232" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">RAG</text>
+<rect x="564" y="212" width="86" height="30" rx="5" fill="#F472B6" fill-opacity="0.085" stroke="#F472B6" stroke-opacity="0.34"/>
+<text x="607.0" y="232" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">ChromaDB</text>
+<rect x="659" y="212" width="71" height="30" rx="5" fill="#F472B6" fill-opacity="0.085" stroke="#F472B6" stroke-opacity="0.34"/>
+<text x="694.5" y="232" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">Ollama</text>
+<path d="M64 254 H1136" stroke="#262138" stroke-opacity="0.55"/>
+<text x="64" y="285" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="500" fill="#6F6991" letter-spacing="1.8" text-anchor="start">OPTIMISATION</text>
+<rect x="268" y="264" width="63" height="30" rx="5" fill="#FBBF24" fill-opacity="0.085" stroke="#FBBF24" stroke-opacity="0.34"/>
+<text x="299.5" y="284" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">NumPy</text>
+<rect x="340" y="264" width="63" height="30" rx="5" fill="#FBBF24" fill-opacity="0.085" stroke="#FBBF24" stroke-opacity="0.34"/>
+<text x="371.5" y="284" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">SciPy</text>
+<rect x="412" y="264" width="63" height="30" rx="5" fill="#FBBF24" fill-opacity="0.085" stroke="#FBBF24" stroke-opacity="0.34"/>
+<text x="443.5" y="284" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">CVXPY</text>
+<rect x="484" y="264" width="71" height="30" rx="5" fill="#FBBF24" fill-opacity="0.085" stroke="#FBBF24" stroke-opacity="0.34"/>
+<text x="519.5" y="284" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">Convex</text>
+<rect x="564" y="264" width="123" height="30" rx="5" fill="#FBBF24" fill-opacity="0.085" stroke="#FBBF24" stroke-opacity="0.34"/>
+<text x="625.5" y="284" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">Combinatorial</text>
+<path d="M64 306 H1136" stroke="#262138" stroke-opacity="0.55"/>
+<text x="64" y="337" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="500" fill="#6F6991" letter-spacing="1.8" text-anchor="start">DATA</text>
+<rect x="268" y="316" width="71" height="30" rx="5" fill="#A78BFA" fill-opacity="0.085" stroke="#A78BFA" stroke-opacity="0.34"/>
+<text x="303.5" y="336" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">Pandas</text>
+<rect x="348" y="316" width="101" height="30" rx="5" fill="#A78BFA" fill-opacity="0.085" stroke="#A78BFA" stroke-opacity="0.34"/>
+<text x="398.5" y="336" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">Matplotlib</text>
+<rect x="458" y="316" width="78" height="30" rx="5" fill="#A78BFA" fill-opacity="0.085" stroke="#A78BFA" stroke-opacity="0.34"/>
+<text x="497.0" y="336" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">Seaborn</text>
+<rect x="545" y="316" width="78" height="30" rx="5" fill="#A78BFA" fill-opacity="0.085" stroke="#A78BFA" stroke-opacity="0.34"/>
+<text x="584.0" y="336" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">Tableau</text>
+<rect x="632" y="316" width="48" height="30" rx="5" fill="#A78BFA" fill-opacity="0.085" stroke="#A78BFA" stroke-opacity="0.34"/>
+<text x="656.0" y="336" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">EDA</text>
+<rect x="689" y="316" width="161" height="30" rx="5" fill="#A78BFA" fill-opacity="0.085" stroke="#A78BFA" stroke-opacity="0.34"/>
+<text x="769.5" y="336" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">Hypothesis testing</text>
+<path d="M64 358 H1136" stroke="#262138" stroke-opacity="0.55"/>
+<text x="64" y="389" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11" font-weight="500" fill="#6F6991" letter-spacing="1.8" text-anchor="start">TOOLS</text>
+<rect x="268" y="368" width="63" height="30" rx="5" fill="#2DD4BF" fill-opacity="0.085" stroke="#2DD4BF" stroke-opacity="0.34"/>
+<text x="299.5" y="388" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">MySQL</text>
+<rect x="340" y="368" width="71" height="30" rx="5" fill="#2DD4BF" fill-opacity="0.085" stroke="#2DD4BF" stroke-opacity="0.34"/>
+<text x="375.5" y="388" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">SQLite</text>
+<rect x="420" y="368" width="48" height="30" rx="5" fill="#2DD4BF" fill-opacity="0.085" stroke="#2DD4BF" stroke-opacity="0.34"/>
+<text x="444.0" y="388" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">Git</text>
+<rect x="477" y="368" width="71" height="30" rx="5" fill="#2DD4BF" fill-opacity="0.085" stroke="#2DD4BF" stroke-opacity="0.34"/>
+<text x="512.5" y="388" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">Docker</text>
+<rect x="557" y="368" width="63" height="30" rx="5" fill="#2DD4BF" fill-opacity="0.085" stroke="#2DD4BF" stroke-opacity="0.34"/>
+<text x="588.5" y="388" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">Flask</text>
+<rect x="629" y="368" width="71" height="30" rx="5" fill="#2DD4BF" fill-opacity="0.085" stroke="#2DD4BF" stroke-opacity="0.34"/>
+<text x="664.5" y="388" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">OpenCV</text>
+<rect x="709" y="368" width="48" height="30" rx="5" fill="#2DD4BF" fill-opacity="0.085" stroke="#2DD4BF" stroke-opacity="0.34"/>
+<text x="733.0" y="388" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="middle">AWS</text>
 </svg>

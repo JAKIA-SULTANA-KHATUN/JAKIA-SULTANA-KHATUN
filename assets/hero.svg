@@ -1,49 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Jakia Sultana Khatun. M.Tech IT at IIEST Shibpur. Data science, machine learning and agentic AI.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 392" width="1200" height="392" role="img" aria-label="Jakia Sultana Khatun. M.Tech IT at IIEST Shibpur. Data science, machine learning and agentic AI systems.">
   <defs>
-    <linearGradient id="hbg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#150C2E"/>
-      <stop offset="0.55" stop-color="#1C1140"/>
-      <stop offset="1" stop-color="#0C1B2E"/>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#09090F"/><stop offset="1" stop-color="#0E0D18"/>
     </linearGradient>
-    <linearGradient id="hrule" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#C084FC"/>
-      <stop offset="1" stop-color="#5EEAD4"/>
-    </linearGradient>
-    <radialGradient id="hglow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#C084FC" stop-opacity="0.30"/>
-      <stop offset="1" stop-color="#C084FC" stop-opacity="0"/>
-    </radialGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#FFFFFF" fill-opacity="0.05"/>
+    </pattern>
   </defs>
-  <rect width="1200" height="340" rx="18" fill="url(#hbg)"/>
-  <circle cx="1010" cy="150" r="230" fill="url(#hglow)"/>
-
-  <g opacity="0.55" stroke="#5EEAD4" stroke-width="1.4" fill="none">
-    <path d="M905 112 L1000 170 L905 228"/>
-    <path d="M1000 170 L1098 118"/>
-    <path d="M1000 170 L1098 222"/>
-    <path d="M905 112 L905 228"/>
-  </g>
-  <g fill="#C084FC">
-    <circle cx="905" cy="112" r="9"/>
-    <circle cx="905" cy="228" r="9"/>
-    <circle cx="1098" cy="118" r="7"/>
-    <circle cx="1098" cy="222" r="7"/>
-  </g>
-  <circle cx="1000" cy="170" r="15" fill="#5EEAD4"/>
-
-  <text x="72" y="118" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#F8FAFC" letter-spacing="0.5">Jakia Sultana Khatun</text>
-  <rect x="72" y="140" width="132" height="4" rx="2" fill="url(#hrule)"/>
-  <text x="72" y="184" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="23" font-weight="600" fill="#CBB6F2">M.Tech (IT) @ IIEST Shibpur</text>
-  <text x="72" y="220" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" fill="#9FB3C8">Data science &#183; Machine learning &#183; Agentic AI systems</text>
-
-  <g font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="600">
-    <rect x="72" y="248" width="150" height="38" rx="19" fill="#C084FC" fill-opacity="0.14" stroke="#C084FC" stroke-opacity="0.5"/>
-    <text x="147" y="272" fill="#D8BFFF" text-anchor="middle">Python &#183; SQL</text>
-    <rect x="236" y="248" width="196" height="38" rx="19" fill="#5EEAD4" fill-opacity="0.12" stroke="#5EEAD4" stroke-opacity="0.45"/>
-    <text x="334" y="272" fill="#9FEEE0" text-anchor="middle">PyTorch &#183; scikit-learn</text>
-    <rect x="446" y="248" width="206" height="38" rx="19" fill="#F0ABFC" fill-opacity="0.10" stroke="#F0ABFC" stroke-opacity="0.40"/>
-    <text x="549" y="272" fill="#EFC7F7" text-anchor="middle">CrewAI &#183; LangGraph &#183; RAG</text>
-  </g>
-
-  <text x="72" y="314" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" fill="#7E8CA0">Kolkata, India &#183; open to data science, ML and AI engineering roles &#183; 2027</text>
+  <rect width="1200" height="392" rx="16" fill="url(#g)"/>
+  <rect width="1200" height="392" rx="16" fill="url(#dots)"/>
+  <rect x="0.5" y="0.5" width="1199" height="391" rx="16" fill="none" stroke="#262138"/>
+<g stroke="#262138" stroke-width="1.4" fill="none"><path d="M22 35 L22 22 L35 22"/><path d="M1178 35 L1178 22 L1165 22"/><path d="M22 357 L22 370 L35 370"/><path d="M1178 357 L1178 370 L1165 370"/></g>
+<text x="64" y="76" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="12" font-weight="500" fill="#6F6991" letter-spacing="2.4" text-anchor="start">M.TECH (IT) &#183; IIEST SHIBPUR &#183; KOLKATA, INDIA</text>
+<text x="64" y="152" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="60" font-weight="700" fill="#F6F4FF" letter-spacing="-0.5" text-anchor="start">Jakia Sultana Khatun</text>
+<path d="M64 182 H1136" stroke="#262138"/>
+<path d="M64 182 H236" stroke="#A78BFA" stroke-width="2.5"/>
+<text x="64" y="222" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="21" font-weight="400" fill="#BDB7D4" letter-spacing="0" text-anchor="start">Data science &#183; Machine learning &#183; Agentic AI systems</text>
+<text x="64" y="252" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6F6991" letter-spacing="0" text-anchor="start">I build and validate models end to end &#8212; solvers, agents and the pipelines around them.</text>
+<rect x="64" y="276" width="120" height="34" rx="6" fill="#A78BFA" fill-opacity="0.10" stroke="#A78BFA" stroke-opacity="0.45"/>
+<text x="124.0" y="298" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#A78BFA" letter-spacing="0" text-anchor="middle">Python &#183; SQL</text>
+<rect x="196" y="276" width="192" height="34" rx="6" fill="#2DD4BF" fill-opacity="0.10" stroke="#2DD4BF" stroke-opacity="0.45"/>
+<text x="292.0" y="298" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#2DD4BF" letter-spacing="0" text-anchor="middle">PyTorch &#183; scikit-learn</text>
+<rect x="400" y="276" width="206" height="34" rx="6" fill="#F472B6" fill-opacity="0.10" stroke="#F472B6" stroke-opacity="0.45"/>
+<text x="503.0" y="298" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#F472B6" letter-spacing="0" text-anchor="middle">CrewAI &#183; LangGraph &#183; RAG</text>
+<path d="M64 338 H1136" stroke="#262138" stroke-dasharray="2 5"/>
+<text x="64" y="364" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11.5" font-weight="500" fill="#6F6991" letter-spacing="2.4" text-anchor="start">OPEN TO DATA SCIENCE, ML AND AI ENGINEERING ROLES &#183; 2027</text>
+<g stroke="#262138" stroke-width="1.6"><path d="M830 118 H1130"/><path d="M830 170 H1130"/><path d="M830 222 H1130"/></g><path d="M980 118 V222" stroke="#A78BFA" stroke-width="2"/><circle cx="980" cy="118" r="7.5" fill="#A78BFA"/><circle cx="980" cy="170" r="7.5" fill="#A78BFA"/><circle cx="980" cy="222" r="15" fill="none" stroke="#A78BFA" stroke-width="2.4"/><path d="M965 222 H995 M980 207 V237" stroke="#A78BFA" stroke-width="2.4"/><text x="812" y="122" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="13" font-weight="500" fill="#6F6991" letter-spacing="0" text-anchor="start">a</text><text x="812" y="174" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="13" font-weight="500" fill="#6F6991" letter-spacing="0" text-anchor="start">b</text><text x="812" y="226" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="13" font-weight="500" fill="#6F6991" letter-spacing="0" text-anchor="start">c</text><text x="1142" y="122" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="13" font-weight="500" fill="#6F6991" letter-spacing="0" text-anchor="start">a</text><text x="1142" y="174" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="13" font-weight="500" fill="#6F6991" letter-spacing="0" text-anchor="start">b</text><text x="1142" y="226" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="13" font-weight="500" fill="#BDB7D4" letter-spacing="0" text-anchor="start">ab&#8853;c</text><text x="922" y="270" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="10.5" font-weight="500" fill="#6F6991" letter-spacing="2.6" text-anchor="start">TOFFOLI &#183; CCNOT</text>
 </svg>
